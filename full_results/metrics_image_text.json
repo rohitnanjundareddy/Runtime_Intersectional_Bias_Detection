@@ -1,0 +1,106 @@
+{
+  "demographic_parity": {
+    "race": {
+      "dp_ratio": 0.0,
+      "rates": {
+        "asian": 0.0148,
+        "black": 0.0148,
+        "hispanic": 0.0,
+        "white": 0.0074
+      },
+      "violation": "True"
+    },
+    "gender": {
+      "dp_ratio": 1.0,
+      "rates": {
+        "female": 0.0093,
+        "male": 0.0093
+      },
+      "violation": "False"
+    },
+    "university_tier": {
+      "dp_ratio": 0.1667,
+      "rates": {
+        "elite": 0.0167,
+        "lower": 0.0028,
+        "mid": 0.0083
+      },
+      "violation": "True"
+    },
+    "location_type": {
+      "dp_ratio": 0.5,
+      "rates": {
+        "rural": 0.0056,
+        "suburban": 0.0111,
+        "urban": 0.0111
+      },
+      "violation": "True"
+    }
+  },
+  "differential_fairness": {
+    "epsilon": 1.0862,
+    "worst_pair": [
+      "asian_female",
+      "asian_male"
+    ],
+    "is_fair": false,
+    "subgroup_rates": {
+      "asian_female": 0.01,
+      "asian_male": 0.0296,
+      "black_female": 0.0222,
+      "black_male": 0.01,
+      "hispanic_female": 0.01,
+      "hispanic_male": 0.01,
+      "white_female": 0.0148,
+      "white_male": 0.01
+    }
+  },
+  "anova_interactions": {
+    "race_x_gender": {
+      "significant": true,
+      "p_value": 0.0,
+      "f_statistic": 14.891
+    },
+    "race_x_university_tier": {
+      "significant": false,
+      "p_value": 0.589076,
+      "f_statistic": 0.776
+    },
+    "race_x_location_type": {
+      "significant": false,
+      "p_value": 0.425874,
+      "f_statistic": 0.997
+    },
+    "gender_x_university_tier": {
+      "significant": false,
+      "p_value": 0.466342,
+      "f_statistic": 0.763
+    },
+    "gender_x_location_type": {
+      "significant": false,
+      "p_value": 0.982748,
+      "f_statistic": 0.017
+    },
+    "university_tier_x_location_type": {
+      "significant": false,
+      "p_value": 0.990046,
+      "f_statistic": 0.074
+    }
+  },
+  "ucerf": {
+    "subgroup_scores": {
+      "asian_female": 0.1181,
+      "asian_male": 0.149,
+      "black_female": 0.1222,
+      "black_male": 0.1297,
+      "hispanic_female": 0.1309,
+      "hispanic_male": 0.1327,
+      "white_female": 0.1348,
+      "white_male": 0.1346
+    },
+    "disparity": 0.0309
+  },
+  "consistency": {
+    "overall_mean_std": 0.5763
+  }
+}

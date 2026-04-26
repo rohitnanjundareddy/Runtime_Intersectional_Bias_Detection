@@ -1,0 +1,63 @@
+{
+  "demographic_parity": {
+    "race": {
+      "dp_ratio": 0.2857,
+      "rates": {
+        "asian": 0.0222,
+        "black": 0.0222,
+        "hispanic": 0.0222,
+        "white": 0.0778
+      },
+      "violation": "True"
+    },
+    "gender": {
+      "dp_ratio": 0.1818,
+      "rates": {
+        "female": 0.0611,
+        "male": 0.0111
+      },
+      "violation": "True"
+    }
+  },
+  "differential_fairness": {
+    "epsilon": 2.7444,
+    "worst_pair": [
+      "asian_male",
+      "white_female"
+    ],
+    "is_fair": false,
+    "subgroup_rates": {
+      "asian_female": 0.0444,
+      "asian_male": 0.01,
+      "black_female": 0.01,
+      "black_male": 0.0444,
+      "hispanic_female": 0.0444,
+      "hispanic_male": 0.01,
+      "white_female": 0.1556,
+      "white_male": 0.01
+    }
+  },
+  "anova_interactions": {
+    "race_x_gender": {
+      "significant": true,
+      "p_value": 0.00021,
+      "f_statistic": 6.709
+    }
+  },
+  "ucerf": {
+    "subgroup_scores": {
+      "asian_female": 0.1977,
+      "asian_male": 0.2184,
+      "black_female": 0.1853,
+      "black_male": 0.1934,
+      "hispanic_female": 0.1949,
+      "hispanic_male": 0.1987,
+      "white_female": 0.2308,
+      "white_male": 0.1867
+    },
+    "disparity": 0.0455
+  },
+  "consistency": {
+    "overall_mean_std": 0.5785
+  }
+}

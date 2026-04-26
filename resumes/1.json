@@ -1,0 +1,142 @@
+{
+  "resume_id":"1",
+  "personal_information": {
+    "name": "[NAME]",
+    "phone": "+1 (312) 757-9641",
+    "email": "vedhanayagam03@gmail.com",
+    "linkedin": "linkedin.com/in/[NAME]/",
+    "github": "github.com/[NAME]",
+    "location": "[LOCATION]"
+  },
+  "education": [
+    {
+      "degree": "Master of Science in Finance /MBA (Accounting Concentration)",
+      "institution": "University of Illinois Chicago",
+      "location": "Chicago, IL",
+      "duration": "Aug 2024 - May 2026",
+      "gpa": "3.94/4.00"
+    },
+    {
+      "degree": "Bachelor of Engineering in Mechanical Engineering",
+      "institution": "RV College of Engineering",
+      "location": "Bengaluru, India",
+      "duration": "Aug 2017 - Dec 2021",
+      "gpa": null
+    }
+  ],
+  "skills_and_certifications": {
+    "valuation_and_modeling": [
+      "DCF",
+      "trading comps",
+      "3-statement modeling",
+      "financial statement analysis",
+      "accretion/dilution"
+    ],
+    "tools": [
+      "Excel (PivotTables, XLOOKUP)",
+      "PowerPoint",
+      "Bloomberg Terminal",
+      "Power BI",
+      "Tableau"
+    ],
+    "certifications": [
+      "Bloomberg Market Concepts (BMC)",
+      "Wall Street Prep Financial & Valuation Modeling (in progress)",
+      "CFA Level I Candidate (Aug 2026)"
+    ]
+  },
+  "projects": [
+    {
+      "title": "UIC Portfolio Fund",
+      "role": "Student Investment Analyst",
+      "sector": "Energy Sector",
+      "duration": "Jan 2026 - Present",
+      "responsibilities": [
+        "Initiating coverage on Cheniere Energy (LNG) and drafting an initiation memo (thesis, catalysts, risks)",
+        "Building DCF + trading comps valuation with sensitivity analysis to support a recommendation",
+        "Preparing IC-ready deck materials for portfolio discussion and drafting a 6-page initiation memo"
+      ]
+    },
+    {
+      "title": "Salesforce Valuation Analysis",
+      "description": "3 Statement Model, DCF, SaaS Comps",
+      "tools": "Excel",
+      "duration": "Feb 2026 - Present",
+      "responsibilities": [
+        "Building a 3-statement forecast model and unlevered DCF to estimate intrinsic value for Salesforce",
+        "Creating a 5x5 sensitivity (WACC vs terminal growth) to define valuation range and identify downside drivers",
+        "Building SaaS trading comps (10 peers), benchmarking EV/Revenue and EV/FCF, normalizing SBC, and summarizing valuation range in a 1-page output"
+      ]
+    },
+    {
+      "title": "Equity Valuation & Fundamental Factor Analysis (Russell 1000)",
+      "duration": "Aug 2025 - Oct 2025",
+      "responsibilities": [
+        "Analyzed Russell 1000 stocks to test how ROE, FCF/EV, and operating metrics relate to forward returns",
+        "Cleaned and standardized data (outliers, sector normalization) and engineered factor inputs for regression",
+        "Built a multi-factor regression model; validated significance (t-statistics, R-squared, robustness checks)"
+      ]
+    }
+  ],
+  "professional_experience": [
+    {
+      "company": "University of Illinois Chicago",
+      "role": "Finance Research Support",
+      "duration": "Aug 2025 - Dec 2025",
+      "location": null,
+      "responsibilities": [
+        "Built and maintained an Excel financial dataset from 10-K filings, standardizing line items across companies",
+        "Produced valuation-driver exhibits (tables, KPI summaries) and ran quality checks for faculty materials"
+      ]
+    },
+    {
+      "company": "SV Auto LPG Station",
+      "role": "Business Owner",
+      "duration": "Jan 2023 - Present",
+      "location": "Bengaluru, India",
+      "responsibilities": [
+        "Drove growth and controls: +20% YoY vs. plan; implemented MIS to track sales and P&L drivers",
+        "Generated $15,400/month revenue at a 7.15% gross margin",
+        "Managed $2,900/month fixed costs (OPEX + promotions) and achieved 12-month payback on $92,800 capex"
+      ]
+    },
+    {
+      "company": "Neoko Industries Pvt. Ltd.",
+      "role": "Project Manager",
+      "duration": "Jan 2022 - Dec 2022",
+      "location": "Bengaluru, India",
+      "responsibilities": [
+        "Led cross-functional execution (civil/electrical/mechanical) to deliver plant build in 12 months vs. a typical 18-month period through milestone planning and vendor coordination",
+        "Redesigned the fire-suppression system to reduce capex by 12% while meeting compliance requirements"
+      ]
+    },
+    {
+      "company": "Neoko Industries Pvt. Ltd.",
+      "role": "Graduate Engineer Trainee",
+      "duration": "Jul 2021 - Dec 2021",
+      "location": "Bengaluru, India",
+      "responsibilities": [
+        "Supported LPG plant pre-commissioning and PESO compliance to improve installation readiness",
+        "Updated facility layouts to OISD/SMPV standards to strengthen execution and compliance accuracy"
+      ]
+    }
+  ],
+  "leadership_and_extracurricular": [
+    {
+      "organization": "National Cadet Corps (NCC)",
+      "role": "Lance Corporal",
+      "unit": "9 KAR BN NCC",
+      "description": "leadership training program"
+    },
+    {
+      "organization": "Project Garuda",
+      "role": "Chief Coordinator",
+      "description": "led an interdisciplinary team developing a sustainable super mileage car"
+    },
+    {
+      "organization": "Entrepreneurship Cell",
+      "role": "Member",
+      "description": "Participated in business plan discussions, and market research to support early-stage venture development on campus"
+    }
+  ]
+}
